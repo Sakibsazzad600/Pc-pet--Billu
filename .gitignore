@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+*.spec
+.env
+# Your personal wake word file is tied to your Picovoice account; keep it out of git
+assets/*.ppn
